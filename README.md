@@ -1,2 +1,25 @@
-# granny-legacy-coop-updates
-Online updates and Windows launcher for Granny Legacy Co-op. Base game installed separately.
+# Granny Legacy Co-op — обновления
+
+[Скачать лаунчер](https://github.com/goggi22/granny-legacy-coop-updates/releases/latest/download/GrannyCoopLauncher.zip) · [Последний релиз](https://github.com/goggi22/granny-legacy-coop-updates/releases/latest)
+
+Лаунчер для Granny: Legacy 1.9.2, Windows x64. Один раз установите его, затем скачивайте новые версии мода кнопкой «Установить / обновить».
+
+1. Распакуйте весь ZIP лаунчера в папку с правом записи.
+2. Откройте `GrannyCoopLauncher.exe`; файл `.exe.config` оставьте рядом.
+3. Выберите папку игры с `Granny Legacy.exe` и `Granny Legacy_Data`.
+4. Закройте выбранную игру и нажмите **Установить / обновить**.
+5. Дождитесь завершения и нажмите **ИГРАТЬ**. При первом запуске дождитесь генерации interop.
+
+Нужны отдельно установленная игра и .NET Framework 4.7.2 или новее. У Windows 10/11 Framework обычно уже есть.
+
+Канал содержит мод и BepInEx/runtime. Базовая игра скачивается отдельно. Первая чистая установка загружает около 77 МиБ; последующие обновления скачивают только изменившиеся файлы. Все участники сессии должны использовать одинаковую версию мода.
+
+Настройки плагина и существующая конфигурация загрузчика сохраняются. Заменяемые файлы копятся в резервных каталогах `.granny-coop-launcher/transactions` внутри папки игры. При прерывании установки повторный запуск или обновление через лаунчер восстанавливает предыдущие файлы.
+
+Постоянный адрес канала уже встроен в лаунчер:
+
+```text
+https://github.com/goggi22/granny-legacy-coop-updates/releases/latest/download/latest.json
+```
+
+`latest.json` подписан ключом издателя. Остальные файлы с длинными именами SHA-256 — объекты обновления; лаунчер проверяет и устанавливает их сам. Открывать их вручную не нужно.
