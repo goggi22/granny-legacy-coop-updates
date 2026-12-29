@@ -1,16 +1,16 @@
 # Horror Co-op Launcher
 
-Единый нативный Rust-лаунчер **1.3.1** для кооператива в четырёх играх: **Granny Legacy**, **Granny Chapter Two**, **Granny 3** и **The House of Slendrina**. Выберите серию и игру, укажите её оригинальный EXE, а лаунчер установит подходящий мод.
+Единый нативный Rust-лаунчер **1.4.1** для кооператива в шести играх: **Granny Legacy**, **Granny Chapter Two**, **Granny 3**, **The House of Slendrina**, **Slendrina Asylum** и **Slendrina The School**. Выберите серию и игру, укажите её оригинальный EXE, а лаунчер установит подходящий мод.
 
-**[Скачать Horror Co-op Launcher для Windows x64](https://github.com/goggi22/granny-legacy-coop-updates/releases/latest/download/GrannyCoopLauncher.zip)** · [SHA-256](https://github.com/goggi22/granny-legacy-coop-updates/releases/latest/download/GrannyCoopLauncher.zip.sha256) · [Что нового в 1.3.1](https://github.com/goggi22/granny-legacy-coop-updates/releases/tag/launcher-v1.3.1)
+**[Скачать Horror Co-op Launcher для Windows x64](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/launcher-v1.4.1/GrannyCoopLauncher.zip)** · [SHA-256](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/launcher-v1.4.1/GrannyCoopLauncher.zip.sha256) · [Что нового в 1.4.1](https://github.com/goggi22/granny-legacy-coop-updates/releases/tag/launcher-v1.4.1)
 
-![Выбор серии в Horror Co-op Launcher 1.3.1](launcher.png)
+![Выбор серии в Horror Co-op Launcher 1.4.1](launcher.png)
 
 ## Первый запуск
 
 1. Закройте игру. Распакуйте ZIP в отдельную папку, запустите `GrannyCoopLauncher.exe`.
-2. Выберите **Granny** или **Slendrina**. В первой серии отображаются три главы Granny, во второй — The House of Slendrina.
-3. Под карточкой укажите оригинальный EXE нужной игры из таблицы. Для House используется кнопка **Папка игры**.
+2. Выберите **Granny** или **Slendrina**. В первой серии отображаются три главы Granny, во второй — House, Asylum и The School.
+3. Под карточкой укажите оригинальный EXE нужной игры из таблицы. Для игр Slendrina используется кнопка **Папка игры**.
 4. Нажмите **Играть** и дождитесь установки. При первом запуске Granny подготовка библиотек может занять несколько минут.
 
 | Игра | Версия игры | Файл игры | Версия мода | Игроков |
@@ -19,10 +19,12 @@
 | Granny Chapter Two | 1.2.1 | `Granny Chapter Two.exe` | 0.5.8 | до 6 |
 | Granny 3 | 1.0 (x86) | `Granny 3.exe` | 1.1.2 | до 6 |
 | The House of Slendrina | Unity Mono 2022.3.62f2, совместимая сборка | `House of Slendrina.exe` | Alpha 1 Online | до 3 |
+| Slendrina Asylum | Unity Mono, совместимая сборка | `Slendrina Asylum.exe` | Alpha 1 Online | до 3 |
+| Slendrina The School | Unity Mono, совместимая сборка | `Slendrina The School.exe` | Alpha 1 Online | до 3 |
 
-Основной Rust-лаунчер работает на Windows 10/11 x64 без Electron, WebView2 и .NET Framework. Установщик House использует .NET Framework 4.8. Игры не входят в архив; у каждого игрока нужна своя совместимая копия. Не смешивайте папки и загрузчики разных игр.
+Основной Rust-лаунчер работает на Windows 10/11 x64 без Electron, WebView2 и .NET Framework. Установщики игр Slendrina используют .NET Framework 4.8. Игры не входят в архив; у каждого игрока нужна своя совместимая копия. Не смешивайте папки и загрузчики разных игр.
 
-Уже установленный лаунчер: скачайте новый ZIP и замените EXE. Сохранённые пути Granny подхватятся автоматически. Назад к выбору серии — кнопкой **Серии** или Escape.
+Если у вас версия ниже 1.4.1, скачайте новый ZIP и один раз замените EXE. Начиная с 1.4.1 лаунчер автоматически проверяет подписанный канал при запуске, скачивает новые версии и безопасно перезапускается. Сохранённые пути игр не сбрасываются. Без интернета можно продолжить работу с установленной версией. Назад к выбору серии — кнопкой **Серии** или Escape.
 
 ![Карточки трёх глав Granny](launcher-granny.png)
 
@@ -91,7 +93,7 @@
 
 **House of Slendrina Co-op Alpha 1 Online** · до 3 игроков.
 
-![Карточка House of Slendrina](launcher-house.png)
+![Карточки всех трёх игр Slendrina](launcher-slendrina.png)
 
 1. Выберите **Slendrina → The House of Slendrina**, затем оригинальный EXE.
 2. Запустите игру и нажмите **Coop** в главном меню. Relay по умолчанию: `https://itsd4wg.cv/house`.
@@ -103,13 +105,37 @@
 
 Публичный VPS Relay отделён от Granny. Проверены HTTPS, два гостевых UDP-канала и подключение трёх реальных процессов Unity с общим раундом и подбором ключа. Полное ручное прохождение на трёх разных ПК пока не проверено.
 
-[Скачать мод отдельно](https://github.com/goggi22/granny-legacy-coop-updates/releases/latest/download/HouseCoop-Alpha1-Online.zip) · [SHA-256](https://github.com/goggi22/granny-legacy-coop-updates/releases/latest/download/HouseCoop-Alpha1-Online.zip.sha256)
+[Скачать мод отдельно](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/launcher-v1.4.1/HouseCoop-Alpha1-Online.zip) · [SHA-256](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/launcher-v1.4.1/HouseCoop-Alpha1-Online.zip.sha256)
+
+### Slendrina · Asylum
+
+**Asylum Co-op Alpha 1 Online** · до 3 игроков.
+
+- Общие восемь страниц дневника, ключи, двери, ящики, шкафы и лечебные предметы.
+- Слендрина и скримеры локальные; мать Слендрины общая: хост симулирует её ИИ, погоню и взаимодействие с дверями, а действия и урон синхронизируются.
+- Мая, Ева, Ника, эмоции, метки; автоматический перезапуск общего раунда при смерти любого игрока и общий финал.
+- Хост создаёт комнату в Coop, гости вводят код. Relay: `https://itsd4wg.cv/asylum`. Проверены 60 контрольных событий на трёх процессах, в том числе через VPS.
+
+[Скачать мод отдельно](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/launcher-v1.4.1/AsylumCoop-Alpha1-Online.zip) · [SHA-256](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/launcher-v1.4.1/AsylumCoop-Alpha1-Online.zip.sha256)
+
+### Slendrina · The School
+
+**The School Co-op Alpha 1 Online** · до 3 игроков.
+
+- Общие восемь предохранителей, ключи, двери, аптечки, медвежонок, пазл фотографии и родная финальная катсцена.
+- Мая, Ева, Ника, эмоции, метки и карта четырёх этажей.
+- У каждого локальная Слендрина и скримеры; при смерти одного игрока весь раунд автоматически перезапускается. Финал запускается сразу у всех.
+- Хост создаёт комнату в Coop, гости вводят код. Relay: `https://itsd4wg.cv/school`. Проверены 43 локальных и 12 VPS-сценариев на трёх процессах.
+
+[Скачать мод отдельно](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/launcher-v1.4.1/SchoolCoop-Alpha1-Online.zip) · [SHA-256](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/launcher-v1.4.1/SchoolCoop-Alpha1-Online.zip.sha256)
+
+Asylum и The School пока Alpha: ручное прохождение на трёх разных компьютерах не проверено. Все три Slendrina используют отдельные Relay, комнаты разных игр не смешиваются.
 
 ## Обновления
 
 Для Granny лаунчер проверяет отдельные подписанные каналы, SHA-256 файлов, скачивает только изменившиеся файлы и сохраняет настройки. Резервные копии находятся в `.granny-coop-launcher/transactions` внутри папки игры. Если установка прервалась, закройте игру и откройте лаунчер снова.
 
-House Alpha 1 Online встроена в лаунчер 1.3.1. При установке сохраняется резервная копия исходной `Assembly-CSharp.dll`. Лаунчер проверяет совместимость и автоматически обновляет ранее установленную проверенную Alpha 1. Для ручного удаления House используйте `Remove.cmd` из отдельного архива мода.
+House, Asylum и School Alpha 1 Online встроены в лаунчер 1.4.1. При установке сохраняется резервная копия исходной `Assembly-CSharp.dll`. Лаунчер проверяет совместимость и автоматически обновляет ранее установленную проверенную Alpha 1. Для ручного удаления модов Slendrina используйте `Remove.cmd` из отдельного архива мода.
 
-Для обычной установки достаточно `GrannyCoopLauncher.zip`. Служебные файлы Granny лаунчер скачивает сам.
+Для обычной установки достаточно `GrannyCoopLauncher.zip`. Служебные файлы Granny лаунчер скачивает сам. Сам лаунчер использует отдельный подписанный RSA/SHA-256 манифест `launcher.json` в основной ветке, не зависящий от релизов игр.
 
