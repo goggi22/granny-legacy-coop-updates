@@ -1,10 +1,10 @@
 # Horror Co-op Launcher
 
-Единый нативный Rust-лаунчер **1.4.5** для кооператива в девяти играх: **Granny Legacy**, **Granny Chapter Two**, **Granny 3**, **The House of Slendrina**, **Slendrina Asylum**, **Slendrina The School**, **Slendrina The Forest**, **The Child of Slendrina** и **Slendrina X**. Выберите серию и игру, укажите её оригинальный EXE, а лаунчер установит подходящий мод.
+Единый нативный Rust-лаунчер **1.4.6** для кооператива в девяти играх: **Granny Legacy**, **Granny Chapter Two**, **Granny 3**, **The House of Slendrina**, **Slendrina Asylum**, **Slendrina The School**, **Slendrina The Forest**, **The Child of Slendrina** и **Slendrina X**. Выберите серию и игру, укажите её оригинальный EXE, а лаунчер установит подходящий мод.
 
-**[Скачать Horror Co-op Launcher для Windows x64](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/launcher-v1.4.5/GrannyCoopLauncher.zip)** · [SHA-256](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/launcher-v1.4.5/GrannyCoopLauncher.zip.sha256) · [Что нового в 1.4.5](https://github.com/goggi22/granny-legacy-coop-updates/releases/tag/launcher-v1.4.5)
+**[Скачать Horror Co-op Launcher для Windows x64](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/launcher-v1.4.6/GrannyCoopLauncher.zip)** · [SHA-256](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/launcher-v1.4.6/GrannyCoopLauncher.zip.sha256) · [Что нового в 1.4.6](https://github.com/goggi22/granny-legacy-coop-updates/releases/tag/launcher-v1.4.6)
 
-![Выбор серии в Horror Co-op Launcher 1.4.5](launcher.png)
+![Выбор серии в Horror Co-op Launcher 1.4.6](launcher.png)
 
 ## Первый запуск
 
@@ -23,7 +23,7 @@
 | Slendrina The School | Unity Mono, совместимая сборка | `Slendrina The School.exe` | Alpha 1 Online | до 3 |
 | Slendrina The Forest | Unity Mono, совместимая сборка | `Slendrina The Forest.exe` | Alpha 1 Online | до 3 |
 | The Child of Slendrina | Unity Mono, совместимая сборка | `The Child of Slendrina.exe` | Alpha 1 Online | до 3 |
-| Slendrina X | Unity Mono, совместимая сборка | `Slendrina X.exe` | Alpha 1.3 Online | до 3 |
+| Slendrina X | Unity Mono, совместимая сборка | `Slendrina X.exe` | Alpha 1.4 Online | до 3 |
 
 Основной Rust-лаунчер работает на Windows 10/11 x64 без Electron, WebView2 и .NET Framework. Установщики игр Slendrina используют .NET Framework 4.8. Игры не входят в архив; у каждого игрока нужна своя совместимая копия. Не смешивайте папки и загрузчики разных игр.
 
@@ -151,18 +151,18 @@
 
 ### Slendrina · Slendrina X
 
-**Alpha 1.3 Online** · до 3 игроков. Пазл с плитками, пианино, наковальня, меч, битва и общий финал. Монстр и два паука проверены против каждого из трёх игроков. 70 локальных и 38 VPS-проверок. В Alpha 1.1 исправлены попадания мечом по паукам, добавлены баннихоп (Space с ускорением до 1,65×), танцы в движении и камера от третьего лица. 32 целевые проверки новой сборки. Для совместной игры обновитесь все. Alpha 1.2: GoldSrc-inspired uncapped bunnyhop, air-strafe, crouch-hop, speedometer, original procedural butterfly knife with F inspect. 89 automated gameplay checks passed; no private assets. Alpha 1.3 hotfix: remote avatars no longer obstruct the native final ritual camera or book. Native duel and synchronized escape retained; 12 targeted checks passed on three real game processes.
+**Alpha 1.4 Online** · до 3 игроков. Пазл с плитками, пианино, наковальня, меч, битва и общий финал. Монстр и два паука проверены против каждого из трёх игроков. 70 локальных и 38 VPS-проверок. В Alpha 1.1 исправлены попадания мечом по паукам, добавлены баннихоп (Space с ускорением до 1,65×), танцы в движении и камера от третьего лица. 32 целевые проверки новой сборки. Для совместной игры обновитесь все. Alpha 1.2: GoldSrc-inspired uncapped bunnyhop, air-strafe, crouch-hop, speedometer, original procedural butterfly knife with F inspect. 89 automated gameplay checks passed; no private assets. Alpha 1.3 hotfix: remote avatars no longer obstruct the native final ritual camera or book. Native duel and synchronized escape retained; 12 targeted checks passed on three real game processes. Alpha 1.4: only the host enters and fights the final ritual; guests retain normal movement in the pre-finale room. Shared key and final escape after host native transition. Update all players and create a fresh room (new handshake SlendrinaX1.4). 18 targeted native gameplay checks passed.
 
 Отдельный Relay: `https://itsd4wg.cv/slendrinax`. Локальная Слендрина и скримеры, общие предметы, рестарт всей команды после смерти любого участника, общий финал.
 
-[Скачать мод отдельно](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/slendrinax-v0.1.3/SlendrinaXCoop-Alpha1.3-Online.zip) · [SHA-256](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/slendrinax-v0.1.3/SlendrinaXCoop-Alpha1.3-Online.zip.sha256)
+[Скачать мод отдельно](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/slendrinax-v0.1.4/SlendrinaXCoop-Alpha1.4-Online.zip) · [SHA-256](https://github.com/goggi22/granny-legacy-coop-updates/releases/download/slendrinax-v0.1.4/SlendrinaXCoop-Alpha1.4-Online.zip.sha256)
 Все шесть игр Slendrina пока в Alpha. Полное ручное прохождение с трёх физических ПК не проверено; сетевые тесты проводились на трёх реальных процессах Unity, в том числе через VPS. У каждой игры свой Relay.
 
 ## Обновления
 
 Для Granny лаунчер проверяет отдельные подписанные каналы, SHA-256 файлов, скачивает только изменившиеся файлы и сохраняет настройки. Резервные копии находятся в `.granny-coop-launcher/transactions` внутри папки игры. Если установка прервалась, закройте игру и откройте лаунчер снова.
 
-Все шесть модов Slendrina встроены в лаунчер 1.4.5. При установке сохраняется резервная копия исходной `Assembly-CSharp.dll`. Лаунчер проверяет совместимость и отказывается перезаписывать неизвестные модификации. Asylum и Slendrina X Alpha 1 обновляется до Alpha 1.1 только при подтверждённых исходных и установленных файлах. Для ручного удаления используйте `Remove.cmd` из архива мода. Для установки Alpha 1.1 в Slendrina X достаточно перезапустить самообновляющийся лаунчер и запустить игру. Slendrina X official Alpha 1 and 1.1 upgrade automatically to Alpha 1.2; custom DLLs are preserved. Verified Slendrina X Alpha 1, 1.1 and 1.2 upgrade directly to Alpha 1.3; unknown/private DLLs are preserved.
+Все шесть модов Slendrina встроены в лаунчер 1.4.6. При установке сохраняется резервная копия исходной `Assembly-CSharp.dll`. Лаунчер проверяет совместимость и отказывается перезаписывать неизвестные модификации. Asylum и Slendrina X Alpha 1 обновляется до Alpha 1.1 только при подтверждённых исходных и установленных файлах. Для ручного удаления используйте `Remove.cmd` из архива мода. Для установки Alpha 1.1 в Slendrina X достаточно перезапустить самообновляющийся лаунчер и запустить игру. Slendrina X official Alpha 1 and 1.1 upgrade automatically to Alpha 1.2; custom DLLs are preserved. Verified Slendrina X Alpha 1, 1.1 and 1.2 upgrade directly to Alpha 1.3; unknown/private DLLs are preserved. Verified Slendrina X Alpha 1, 1.1, 1.2 and 1.3 upgrade directly to Alpha 1.4; unknown/private DLLs are preserved. All players must restart/update before creating a new X room.
 
 Для обычной установки достаточно `GrannyCoopLauncher.zip`. Служебные файлы Granny лаунчер скачивает сам. Сам лаунчер использует отдельный подписанный RSA/SHA-256 манифест `launcher.json` в основной ветке, не зависящий от релизов игр.
 
